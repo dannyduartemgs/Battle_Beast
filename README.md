@@ -15,6 +15,9 @@ Battle Beast comes to Risk of Rain 2 looking for a worthy challenge.
 
 Thanks to Rob for the Ravager character, enjoy!
 
+If you wish to contact me or request a skin here's my discord: dannyduartemgs <br />
+
+
 Credits: <br />
 Model: https://www.deviantart.com/spokanejack/art/Battle-Beast-1033037544 <br />
 Audrey for the skin Tutorial: https://www.youtube.com/watch?v=tQUqlNFgrDM <br />
